@@ -1,0 +1,14 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adventure travel scene">
+  <defs>
+    <linearGradient id="adSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#adSky)"/>
+  <circle cx="980" cy="140" r="66" fill="#facc15"/>
+  <path d="M80 700 L360 250 L610 700 Z" fill="#0f766e"/>
+  <path d="M380 700 L700 190 L1010 700 Z" fill="#115e59"/>
+  <path d="M0 640 C170 590 260 700 430 640 C570 590 690 700 860 640 C990 600 1090 670 1200 640 L1200 800 L0 800 Z" fill="#14532d"/>
+  <text x="60" y="90" fill="#082f49" font-size="52" font-family="Arial, sans-serif" font-weight="700">Adventure</text>
+</svg>

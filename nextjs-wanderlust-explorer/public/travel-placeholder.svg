@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Travel illustration placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)" />
+  <circle cx="980" cy="140" r="72" fill="#facc15" />
+  <path d="M0 560 C160 500 240 620 380 560 C540 490 670 620 830 560 C980 500 1070 610 1200 560 L1200 800 L0 800 Z" fill="url(#ground)" />
+  <path d="M120 610 L300 360 L500 610 Z" fill="#155e75" opacity="0.9" />
+  <path d="M360 610 L560 310 L760 610 Z" fill="#164e63" opacity="0.92" />
+  <path d="M620 610 L820 390 L1040 610 Z" fill="#0e7490" opacity="0.86" />
+</svg>

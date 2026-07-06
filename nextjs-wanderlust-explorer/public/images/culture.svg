@@ -1,0 +1,10 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Culture travel scene">
+  <rect width="1200" height="800" fill="#fdf2f8"/>
+  <rect x="120" y="300" width="960" height="380" rx="26" fill="#fecdd3"/>
+  <rect x="220" y="220" width="760" height="90" rx="18" fill="#fb7185"/>
+  <rect x="270" y="390" width="80" height="220" fill="#9f1239"/>
+  <rect x="470" y="390" width="80" height="220" fill="#9f1239"/>
+  <rect x="670" y="390" width="80" height="220" fill="#9f1239"/>
+  <rect x="870" y="390" width="80" height="220" fill="#9f1239"/>
+  <text x="60" y="90" fill="#881337" font-size="52" font-family="Arial, sans-serif" font-weight="700">Culture</text>
+</svg>

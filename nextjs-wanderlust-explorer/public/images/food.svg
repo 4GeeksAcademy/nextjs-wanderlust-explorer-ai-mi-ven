@@ -1,0 +1,11 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Food travel scene">
+  <rect width="1200" height="800" fill="#fff7ed"/>
+  <ellipse cx="600" cy="470" rx="320" ry="190" fill="#fdba74"/>
+  <ellipse cx="600" cy="470" rx="260" ry="140" fill="#fb923c"/>
+  <circle cx="500" cy="430" r="36" fill="#dc2626"/>
+  <circle cx="680" cy="480" r="30" fill="#16a34a"/>
+  <circle cx="600" cy="540" r="32" fill="#facc15"/>
+  <rect x="240" y="160" width="20" height="240" rx="10" fill="#7c2d12"/>
+  <rect x="940" y="160" width="20" height="240" rx="10" fill="#7c2d12"/>
+  <text x="60" y="90" fill="#9a3412" font-size="52" font-family="Arial, sans-serif" font-weight="700">Food</text>
+</svg>

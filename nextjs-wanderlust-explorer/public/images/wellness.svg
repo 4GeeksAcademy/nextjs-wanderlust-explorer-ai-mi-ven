@@ -1,0 +1,9 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wellness travel scene">
+  <rect width="1200" height="800" fill="#ecfeff"/>
+  <circle cx="600" cy="390" r="190" fill="#67e8f9"/>
+  <circle cx="600" cy="390" r="140" fill="#a5f3fc"/>
+  <ellipse cx="600" cy="660" rx="280" ry="70" fill="#bae6fd"/>
+  <path d="M470 620 C520 530 680 530 730 620" fill="none" stroke="#0e7490" stroke-width="18" stroke-linecap="round"/>
+  <path d="M560 560 C575 520 625 520 640 560" fill="none" stroke="#0e7490" stroke-width="16" stroke-linecap="round"/>
+  <text x="60" y="90" fill="#155e75" font-size="52" font-family="Arial, sans-serif" font-weight="700">Wellness</text>
+</svg>

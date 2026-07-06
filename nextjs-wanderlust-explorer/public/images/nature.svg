@@ -1,0 +1,14 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nature travel scene">
+  <defs>
+    <linearGradient id="nSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#nSky)"/>
+  <path d="M0 530 C180 470 330 610 520 550 C700 490 860 610 1030 550 C1110 520 1160 530 1200 540 L1200 800 L0 800 Z" fill="#166534"/>
+  <path d="M160 640 L260 420 L360 640 Z" fill="#15803d"/>
+  <path d="M340 640 L470 380 L610 640 Z" fill="#16a34a"/>
+  <path d="M700 640 L860 360 L1020 640 Z" fill="#22c55e"/>
+  <text x="60" y="90" fill="#14532d" font-size="52" font-family="Arial, sans-serif" font-weight="700">Nature</text>
+</svg>
